@@ -115,4 +115,5 @@ if (operation === "+") {
     result = firstNum % secondNum;
 }
 
+
 document.write("Result: " + result + "<br>");
