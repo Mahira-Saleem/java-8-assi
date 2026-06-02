@@ -117,3 +117,69 @@ if (operation === "+") {
 
 
 document.write("Result: " + result + "<br>");
+
+//   ..........................
+
+var input = prompt("Enter any character (number or letter):");
+
+var code = input.charCodeAt(2);
+
+if (code >= 48 && code <= 57) {
+    document.write("The input is a Number.<br>");
+} else if (code >= 65 && code <= 90) {
+    document.write("The input is an Uppercase letter.<br>");
+} else if (code >= 97 && code <= 122) {
+    document.write("The input is a Lowercase letter.<br>");
+} else {
+    document.write("The input is a special character.<br>");
+}
+
+var num1 = prompt("Enter first integer:");
+var num2 = prompt("Enter second integer:");
+
+var n1 = Number(num1);
+var n2 = Number(num2);
+
+if (n1 > n2) {
+    document.write("The larger number is: " + n1 + "<br>");
+} else if (n2 > n1) {
+    document.write("The larger number is: " + n2 + "<br>");
+} else {
+    document.write("Both numbers are equal.<br>");
+}
+
+
+
+    var correctPassword = "123";
+    var userPassword = prompt("Please enter your password:");
+
+    if (userPassword === "" || userPassword === null) {
+            document.write("Please enter your password<br>");
+    } else if (userPassword === correctPassword) {
+            document.write("Correct! The password you entered matches the original password.<br>");
+    } else {
+        document.write("Incorrect password" +"<br>");
+    }
+
+    var hour = 13; 
+    if (hour < 18) { 
+    greeting = "Good day"; 
+    } else { 
+    greeting = "Good evening"; 
+    }
+        document.write("Greeting output: " + greeting + "<br>");
+
+var time = prompt("Enter hour only (0 to 23):");
+var t = Number(time);
+
+if (t < 12) {
+    document.write("Good morning<br>");
+} else if (t < 17) {
+    document.write("Good afternoon<br>");
+} else if (t < 21) {
+    document.write("Good evening<br>");
+} else if (t <= 23) {
+    document.write("Good night<br>");
+} else {
+    document.write("Invalid time!<br>");
+}
